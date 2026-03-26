@@ -5,7 +5,7 @@ Disciplina: INTERPRETADORES
 Professor: Frank ALCANTARA 
 Grupo no Canvas: RA1 11
 
-Integrantes do grupo com users do GitHub:
+Integrantes do grupo em ordem alfabética:
 1. Gabriela Sofia - gabriela-sofia
 2. Rafaella Guerra - gmhsss
 
@@ -14,9 +14,7 @@ Integrantes do grupo com users do GitHub:
 
 ## O que o projeto faz
 
-Este trabalho lê um arquivo `.txt` com uma expressão por linha, realiza a análise léxica utilizando um autômato finito determinístico (AFD) implementado por funções, constrói uma representação estruturada da expressão e gera um arquivo Assembly ARMv7 compatível com o simulador CPULATOR no modelo DEC1-SOC(v16.1).
-
-Além da compilação, o projeto possui uma etapa em Python usada para validação dos casos de teste e conferência dos resultados esperados durante o desenvolvimento. Realiza a análise léxica utilizando um autômato finito determinístico (AFD) implementado por funções, constrói uma representação estruturada da expressão, executa o cálculo e gera um arquivo Assembly ARMv7 compatível com o simulador CPULATOR no modelo DEC1-SOC(v16.1).
+Este trabalho lê um arquivo `.txt` com uma expressão por linha, realiza a análise léxica utilizando um autômato finito determinístico (AFD) implementado por funções, constrói uma representação estruturada da expressão, executa o cálculo e gera um arquivo Assembly ARMv7 compatível com o simulador CPULATOR no modelo DEC1-SOC(v16.1).
 
 O projeto foi estruturado para manter clareza e facilitar a explicação na prova de autoria.
 
@@ -98,8 +96,6 @@ Teste do programa completo:
 
     python3 tests_programa.py
 
-    O arquivo `tests_programa.py` executa validações sobre os três arquivos de teste da pasta `tests/`, comparando os resultados obtidos com os resultados esperados.
-
 ---
 
 ## Estrutura dos arquivos
@@ -133,9 +129,9 @@ A implementação segue o modelo de Autômato Finito Determinístico, conforme e
 
 ---
 
-### 2. Validação semântica em Python
+### 2. Execução
 
-Após a análise léxica, os tokens são organizados em uma estrutura hierárquica baseada nos parênteses. Durante o desenvolvimento, foi implementada uma avaliação recursiva em Python para validar a semântica das expressões e conferir os resultados esperados dos testes. A execução final da linguagem alvo é representada no Assembly gerado.
+Após a análise léxica, os tokens são organizados em uma estrutura hierárquica baseada nos parênteses. A avaliação das expressões é feita de forma recursiva, respeitando o aninhamento.
 
 - Memória implementada com dicionário  
 - Histórico de resultados implementado com lista  
